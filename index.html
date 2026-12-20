@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arthur Cintra · Desenvolvedor | IA e Cibersegurança</title>
+    <meta
+      name="description"
+      content="Portfólio de Arthur Cintra de Lacerda, técnico em Desenvolvimento de Sistemas (SENAI) de Franca/SP. Projetos com React, Node.js, Python, Electron e visão computacional. Em busca de estágio ou vaga júnior em TI."
+    />
+    <meta name="author" content="Arthur Cintra de Lacerda" />
+    <meta name="theme-color" content="#F5F6F7" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://arthur-cintra.vercel.app/" />
+
+    <!-- Open Graph / redes sociais -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:site_name" content="Arthur Cintra" />
+    <meta property="og:title" content="Arthur Cintra · Desenvolvedor | IA e Cibersegurança" />
+    <meta
+      property="og:description"
+      content="Projetos com React, Node.js, Python, Electron e visão computacional. Em busca de estágio ou vaga júnior em TI."
+    />
+    <meta property="og:url" content="https://arthur-cintra.vercel.app/" />
+    <meta property="og:image" content="https://arthur-cintra.vercel.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Arthur Cintra, desenvolvedor em formação com foco em IA e cibersegurança, com a selfie marcada por caixas de detecção no estilo do YOLOv8"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Arthur Cintra de Lacerda",
+        "alternateName": "Arthur Cintra",
+        "url": "https://arthur-cintra.vercel.app/",
+        "image": "https://arthur-cintra.vercel.app/avatar.webp",
+        "jobTitle": "Desenvolvedor de software em formação",
+        "knowsAbout": ["Inteligência artificial", "Cibersegurança", "Visão computacional", "React", "Node.js", "Python"],
+        "address": { "@type": "PostalAddress", "addressLocality": "Franca", "addressRegion": "SP", "addressCountry": "BR" },
+        "sameAs": [
+          "https://github.com/ThurCintra",
+          "https://gitlab.com/ThurCintra",
+          "https://www.linkedin.com/in/arthur-cintra-46b680329/"
+        ]
+      }
+    </script>
+
+    <!-- Aplica o tema antes da primeira pintura (salvo no navegador ou preferência do sistema). -->
+    <script>
+      ;(function () {
+        try {
+          var saved = localStorage.getItem('theme')
+          var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches
+          if (dark) {
+            document.documentElement.classList.add('dark')
+            document.querySelector('meta[name="theme-color"]').setAttribute('content', '#131416')
+          }
+        } catch (e) {}
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="font-family: system-ui, sans-serif; padding: 2rem; max-width: 40rem">
+        Este site precisa de JavaScript para mostrar os projetos. Código e contato:
+        <a href="https://github.com/ThurCintra">github.com/ThurCintra</a> e
+        <a href="https://www.linkedin.com/in/arthur-cintra-46b680329/">LinkedIn</a>.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

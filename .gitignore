@@ -1,0 +1,12 @@
+node_modules
+dist
+.vercel
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+# cópia do site antigo usada só para reconstruir o conteúdo
+_original
+scripts/out
+.claude
