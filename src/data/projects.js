@@ -74,7 +74,7 @@ export const featuredProjects = [
         'Motor em 3 estágios: detecção com YOLOv8, classificador de textura do material e estabilização em vídeo com rastreamento (ByteTrack), para contar cada item uma vez só.',
         'Cores das 5 lixeiras seguindo a resolução CONAMA 275/2001: plástico, papel, metal, vidro e orgânico/rejeito.',
         'Histórico em SQLite, cálculo de CO₂ evitado, energia economizada e água poupada, e exportação em CSV e PDF.',
-        'Dashboard em Streamlit, API REST em FastAPI e execução em Docker.',
+        'Site em Next.js e API REST em FastAPI, que também rodam juntos em Docker.',
         'Instalador para Windows que não precisa de administrador, gerado e testado automaticamente no GitHub Actions.',
         'Deep Scan opcional com Gemini para casos duvidosos, e correções do usuário que re-treinam o classificador.',
       ],
@@ -82,16 +82,16 @@ export const featuredProjects = [
         '3-stage engine: YOLOv8 detection, a material texture classifier and video stabilization with tracking (ByteTrack), so each item is counted only once.',
         'Bin colors follow the Brazilian CONAMA 275/2001 standard: plastic, paper, metal, glass and organic/landfill.',
         'SQLite history, calculation of avoided CO₂, saved energy and saved water, plus CSV and PDF export.',
-        'Streamlit dashboard, FastAPI REST API and Docker support.',
+        'Next.js website and FastAPI REST API, which can also run together in Docker.',
         'Windows installer that does not require admin rights, built and tested automatically on GitHub Actions.',
         'Optional Deep Scan with Gemini for uncertain cases, and user corrections that retrain the classifier.',
       ],
     },
     role: {
-      pt: 'Projeto individual: modelos e pipeline de visão computacional, dashboard, API, banco de dados, testes e empacotamento.',
-      en: 'Solo project: computer vision models and pipeline, dashboard, API, database, tests and packaging.',
+      pt: 'Projeto individual: modelos e pipeline de visão computacional, site, API, banco de dados, testes e empacotamento.',
+      en: 'Solo project: computer vision models and pipeline, website, API, database, tests and packaging.',
     },
-    stack: ['Python', 'YOLOv8', 'Streamlit', 'FastAPI', 'SQLite', 'Docker', 'GitHub Actions'],
+    stack: ['Python', 'YOLOv8', 'PyTorch', 'FastAPI', 'Next.js', 'SQLite', 'Docker', 'GitHub Actions'],
     links: [
       { type: 'github', url: 'https://github.com/ThurCintra/V.E.R.D.E' },
       { type: 'releases', url: 'https://github.com/ThurCintra/V.E.R.D.E/releases/latest' },
@@ -175,6 +175,27 @@ export const featuredProjects = [
 ]
 
 export const otherProjects = [
+  {
+    title: { pt: 'Rendr', en: 'Rendr' },
+    description: {
+      pt: 'Site que ensina a investir no Brasil: 15 investimentos explicados, simuladores com rendimento real e ferramentas como "Isso é golpe?", com dados oficiais do Banco Central, da B3 e do FGC.',
+      en: 'A website that teaches investing in Brazil: 15 investments explained, simulators with real returns and tools such as a scam checklist, using official data from the Central Bank, B3 and FGC.',
+    },
+    stack: ['Astro', 'TypeScript', 'Vitest'],
+    links: [
+      { type: 'github', url: 'https://github.com/ThurCintra/Rendr' },
+      { type: 'demo', url: 'https://rendr-dusky.vercel.app' },
+    ],
+  },
+  {
+    title: { pt: 'BemGasto', en: 'BemGasto' },
+    description: {
+      pt: 'Monitor de preços que avisa quando um produto chega ao preço da meta. Lê o preço pelos dados estruturados da página (JSON-LD), respeita o robots.txt e protege a coleta contra SSRF.',
+      en: 'Price tracker that alerts you when a product reaches your target price. It reads prices from the page structured data (JSON-LD), respects robots.txt and guards the scraper against SSRF.',
+    },
+    stack: ['TypeScript', 'React', 'Hono', 'Drizzle ORM', 'PostgreSQL', 'Vitest'],
+    links: [{ type: 'github', url: 'https://github.com/ThurCintra/BemGasto' }],
+  },
   {
     title: { pt: 'API de eventos e ingressos', en: 'Events and tickets API' },
     description: {

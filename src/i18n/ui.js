@@ -49,7 +49,7 @@ export const ui = {
       stack: 'Tecnologias',
       close: 'Fechar',
       otherTitle: 'Outros projetos',
-      otherLead: 'Projetos menores do SENAI e de estudo, no GitHub e no GitLab.',
+      otherLead: 'Projetos pessoais, do SENAI e de estudo, no GitHub e no GitLab.',
     },
     about: {
       title: 'Sobre mim',
@@ -142,7 +142,7 @@ export const ui = {
       stack: 'Tech stack',
       close: 'Close',
       otherTitle: 'Other projects',
-      otherLead: 'Smaller school and study projects, on GitHub and GitLab.',
+      otherLead: 'Personal, school and study projects, on GitHub and GitLab.',
     },
     about: {
       title: 'About me',
