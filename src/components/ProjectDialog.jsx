@@ -67,6 +67,8 @@ export default function ProjectDialog({ project, onClose }) {
             ) : (
               <img
                 src={`/${project.image}`}
+                srcSet={`/${project.imageSmall} 640w, /${project.imageMedium} 960w, /${project.image} 1280w`}
+                sizes="min(calc(100vw - 1.5rem), 54rem)"
                 alt={pick(project.imageAlt)}
                 width="1280"
                 height="800"

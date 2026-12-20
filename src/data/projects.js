@@ -7,6 +7,7 @@ export const featuredProjects = [
     kind: { pt: 'app desktop', en: 'desktop app' },
     image: 'projects/pc-sentinel.webp',
     imageSmall: 'projects/pc-sentinel-640.webp',
+    imageMedium: 'projects/pc-sentinel-960.webp',
     imageAlt: {
       pt: 'Tela "Visão geral" do PC Sentinel com temperatura e uso de CPU, GPU, memória, rede, núcleos e discos',
       en: 'PC Sentinel "Overview" screen with CPU, GPU, memory, network, core and disk temperature and usage',
@@ -58,6 +59,7 @@ export const featuredProjects = [
     kind: { pt: 'visão computacional', en: 'computer vision' },
     image: 'projects/verde.webp',
     imageSmall: 'projects/verde-640.webp',
+    imageMedium: 'projects/verde-960.webp',
     imageAlt: {
       pt: 'V.E.R.D.E. analisando uma foto: caixas coloridas marcam uma caixa de leite, um pote e bananas, com a categoria de cada item',
       en: 'V.E.R.D.E. analysing a photo: colored boxes mark a milk carton, a jar and bananas, with the category of each item',
@@ -101,6 +103,7 @@ export const featuredProjects = [
     kind: { pt: 'sistema web e mobile', en: 'web and mobile system' },
     image: 'projects/carometro.webp',
     imageSmall: 'projects/carometro-640.webp',
+    imageMedium: 'projects/carometro-960.webp',
     imageAlt: {
       pt: 'Logo do SIGO, Sistema Integrado de Gestão de Ocorrências, com as etiquetas API REST, painel web, app mobile e Google Classroom',
       en: 'SIGO logo (Integrated Incident Management System) with the labels REST API, web panel, mobile app and Google Classroom',
@@ -137,6 +140,7 @@ export const featuredProjects = [
     kind: { pt: 'plataforma de IA', en: 'AI platform' },
     image: 'projects/osiris.webp',
     imageSmall: 'projects/osiris-640.webp',
+    imageMedium: 'projects/osiris-960.webp',
     imageAlt: {
       pt: 'Tela de login do Osíris, com fundo escuro pontilhado e botão roxo "Iniciar Sessão"',
       en: 'Osíris login screen, with a dark dotted background and a purple "Start Session" button',

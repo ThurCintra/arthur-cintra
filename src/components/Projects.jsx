@@ -22,8 +22,8 @@ function ProjectRow({ project, flip, onOpen }) {
           <span className="frame-tab type-label">{pick(project.kind)}</span>
           <img
             src={`/${project.image}`}
-            srcSet={`/${project.imageSmall} 640w, /${project.image} 1280w`}
-            sizes="(min-width: 1200px) 640px, (min-width: 1024px) 55vw, 100vw"
+            srcSet={`/${project.imageSmall} 640w, /${project.imageMedium} 960w, /${project.image} 1280w`}
+            sizes="(min-width: 1200px) 630px, (min-width: 1024px) 55vw, (min-width: 640px) calc(100vw - 5rem), calc(100vw - 3.5rem)"
             alt={pick(project.imageAlt)}
             width="1280"
             height="800"
