@@ -60,7 +60,7 @@ export const featuredProjects = [
     title: 'V.E.R.D.E.',
     kind: { pt: 'visão computacional', en: 'computer vision' },
     // Capa na lista: logo no centro. O print (image) continua no diálogo de detalhes.
-    cover: { name: 'V.E.R.D.E.', logo: 'projects/logos/verde.svg', width: 46, height: 46, accent: '#3ddb6a' },
+    cover: { name: 'V.E.R.D.E.', logo: 'projects/logos/verde.svg', width: 62, height: 42, accent: '#3ddb6a' },
     image: 'projects/verde.webp',
     imageSmall: 'projects/verde-640.webp',
     imageMedium: 'projects/verde-960.webp',

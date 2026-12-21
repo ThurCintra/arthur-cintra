@@ -255,7 +255,7 @@
     position: absolute;
     inset: 0;
     z-index: -1;
-    background-image: radial-gradient(rgb(255 255 255 / 0.13) 1px, transparent 1.5px);
+    background-image: radial-gradient(rgb(255 255 255 / 0.17) 1px, transparent 1.5px);
     background-size: 20px 20px;
     background-position: center;
     -webkit-mask-image: radial-gradient(ellipse 70% 75% at 50% 50%, #000 15%, transparent 100%);
@@ -269,7 +269,7 @@
     left: 50%;
     top: 44%;
     z-index: -1;
-    width: 62%;
+    width: 68%;
     aspect-ratio: 1;
     transform: translate(-50%, -50%);
     background: radial-gradient(closest-side, color-mix(in oklab, var(--cover-accent) 30%, transparent), transparent);
@@ -289,7 +289,7 @@
 
   .cover-logo {
     display: block;
-    height: 34%;
+    height: 38%;
     width: auto;
     aspect-ratio: var(--logo-ratio);
     filter: drop-shadow(0 10px 28px rgb(0 0 0 / 0.45));
