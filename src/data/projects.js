@@ -65,8 +65,16 @@ export const featuredProjects = [
     imageSmall: 'projects/verde-640.webp',
     imageMedium: 'projects/verde-960.webp',
     imageAlt: {
-      pt: 'V.E.R.D.E. analisando uma foto: caixas coloridas marcam uma caixa de leite, um pote e bananas, com a categoria de cada item',
-      en: 'V.E.R.D.E. analysing a photo: colored boxes mark a milk carton, a jar and bananas, with the category of each item',
+      pt: 'V.E.R.D.E. analisando a foto de exemplo: 3 itens marcados na foto e separados nas lixeiras da coleta seletiva, com aviso do item de que ele não tem certeza',
+      en: 'V.E.R.D.E. analysing the sample photo: 3 items marked on the photo and sorted into the selective collection bins, with a warning for the item it is unsure about',
+    },
+    video: {
+      src: 'projects/verde-demo.mp4',
+      poster: 'projects/verde-demo-poster.webp',
+      label: {
+        pt: 'Vídeo de demonstração do V.E.R.D.E.: análise da foto de exemplo, itens separados por lixeira, busca em Onde jogar? e a tela de Impacto',
+        en: 'V.E.R.D.E. demo video: sample photo analysis, items sorted by bin, a search in Where to throw it? and the Impact screen',
+      },
     },
     team: 1,
     summary: {
@@ -111,8 +119,16 @@ export const featuredProjects = [
     imageSmall: 'projects/carometro-640.webp',
     imageMedium: 'projects/carometro-960.webp',
     imageAlt: {
-      pt: 'Logo do SIGO, Sistema Integrado de Gestão de Ocorrências, com as etiquetas API REST, painel web, app mobile e Google Classroom',
-      en: 'SIGO logo (Integrated Incident Management System) with the labels REST API, web panel, mobile app and Google Classroom',
+      pt: 'Tela inicial do painel web do SIGO com atalhos para editar e criar turmas e as últimas ocorrências e registros (dados de exemplo)',
+      en: 'SIGO web panel home screen with shortcuts to edit and create classes and the latest incidents and records (sample data)',
+    },
+    video: {
+      src: 'projects/carometro-demo.mp4',
+      poster: 'projects/carometro-demo-poster.webp',
+      label: {
+        pt: 'Vídeo de demonstração do painel web do SIGO com dados de exemplo: lista de turmas, alunos da turma, ficha do aluno e registro de uma ocorrência',
+        en: 'SIGO web panel demo video with sample data: class list, students in a class, student profile and registering an incident',
+      },
     },
     team: 4,
     summary: {
@@ -150,8 +166,16 @@ export const featuredProjects = [
     imageSmall: 'projects/osiris-640.webp',
     imageMedium: 'projects/osiris-960.webp',
     imageAlt: {
-      pt: 'Tela de login do Osíris, com fundo escuro pontilhado e botão roxo "Iniciar Sessão"',
-      en: 'Osíris login screen, with a dark dotted background and a purple "Start Session" button',
+      pt: 'Editor de workflows do Osíris: um arquivo ligado ao agente Pesquisador, que passa a tarefa ao agente Redator, e uma nota adesiva',
+      en: 'Osíris workflow editor: a file linked to the Researcher agent, which hands the task to the Writer agent, and a sticky note',
+    },
+    video: {
+      src: 'projects/osiris-demo.mp4',
+      poster: 'projects/osiris-demo-poster.webp',
+      label: {
+        pt: 'Vídeo de demonstração da versão web do Osíris passando pelas telas Home, Workflow, Modelos, Navegador, Terminal e Configurações',
+        en: 'Osíris web version demo video going through the Home, Workflow, Models, Browser, Terminal and Settings screens',
+      },
     },
     status: { pt: 'Em finalização', en: 'Wrapping up' },
     team: 6,
