@@ -5,6 +5,8 @@ export const featuredProjects = [
     slug: 'pc-sentinel',
     title: 'PC Sentinel',
     kind: { pt: 'app desktop', en: 'desktop app' },
+    // Capa na lista: logo no centro. O print (image) continua no diálogo de detalhes.
+    cover: { name: 'PC Sentinel', logo: 'projects/logos/pc-sentinel.svg', width: 784, height: 916, accent: '#60cdff' },
     image: 'projects/pc-sentinel.webp',
     imageSmall: 'projects/pc-sentinel-640.webp',
     imageMedium: 'projects/pc-sentinel-960.webp',
@@ -57,6 +59,8 @@ export const featuredProjects = [
     slug: 'verde',
     title: 'V.E.R.D.E.',
     kind: { pt: 'visão computacional', en: 'computer vision' },
+    // Capa na lista: logo no centro. O print (image) continua no diálogo de detalhes.
+    cover: { name: 'V.E.R.D.E.', logo: 'projects/logos/verde.svg', width: 46, height: 46, accent: '#3ddb6a' },
     image: 'projects/verde.webp',
     imageSmall: 'projects/verde-640.webp',
     imageMedium: 'projects/verde-960.webp',
@@ -101,6 +105,8 @@ export const featuredProjects = [
     slug: 'carometro',
     title: 'Carômetro (SIGO)',
     kind: { pt: 'sistema web e mobile', en: 'web and mobile system' },
+    // Capa na lista: logo no centro. O print (image) continua no diálogo de detalhes.
+    cover: { name: 'SIGO', logo: 'projects/logos/sigo.svg', width: 163, height: 189, accent: '#3b6fd8' },
     image: 'projects/carometro.webp',
     imageSmall: 'projects/carometro-640.webp',
     imageMedium: 'projects/carometro-960.webp',
@@ -138,6 +144,8 @@ export const featuredProjects = [
     slug: 'osiris',
     title: 'Osíris',
     kind: { pt: 'plataforma de IA', en: 'AI platform' },
+    // Capa na lista: logo no centro. O print (image) continua no diálogo de detalhes.
+    cover: { name: 'Osíris', logo: 'projects/logos/osiris.svg', width: 1004, height: 1439, accent: '#8b5cf6' },
     image: 'projects/osiris.webp',
     imageSmall: 'projects/osiris-640.webp',
     imageMedium: 'projects/osiris-960.webp',

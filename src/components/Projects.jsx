@@ -4,6 +4,7 @@ import { featuredProjects, otherProjects } from '../data/projects'
 import Section from './Section'
 import ProjectDialog from './ProjectDialog'
 import ProjectLinks from './ProjectLinks'
+import ProjectCover from './ProjectCover'
 
 // Link direto para um projeto: /#projeto/<slug> abre o diálogo dele.
 const HASH = '#projeto/'
@@ -18,19 +19,9 @@ function ProjectRow({ project, flip, onOpen }) {
     <article aria-labelledby={titleId} className="grid items-center gap-x-12 gap-y-8 lg:grid-cols-12">
       <div className={`lg:col-span-7 ${flip ? 'lg:order-2' : ''}`}>
         {/* Atalho de mouse: clicar na imagem abre os detalhes. No teclado, o botão "Ver detalhes" faz o mesmo. */}
-        <div className="frame cursor-zoom-in" onClick={() => onOpen(project.slug)}>
+        <div className="frame group cursor-zoom-in" onClick={() => onOpen(project.slug)}>
           <span className="frame-tab type-label">{pick(project.kind)}</span>
-          <img
-            src={`/${project.image}`}
-            srcSet={`/${project.imageSmall} 640w, /${project.imageMedium} 960w, /${project.image} 1280w`}
-            sizes="(min-width: 1200px) 630px, (min-width: 1024px) 55vw, (min-width: 640px) calc(100vw - 5rem), calc(100vw - 3.5rem)"
-            alt={pick(project.imageAlt)}
-            width="1280"
-            height="800"
-            loading="lazy"
-            decoding="async"
-            className="block aspect-[16/10] w-full border border-line bg-surface object-cover object-top"
-          />
+          <ProjectCover cover={project.cover} />
         </div>
       </div>
 
